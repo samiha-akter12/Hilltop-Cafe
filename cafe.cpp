@@ -53,6 +53,31 @@ void drawCafe() {
 
 
 
+     // Outdoor table
+    setfillstyle(SOLID_FILL, BROWN);
+    bar(650, 470, 750, 485);  // Table top
+    bar(665, 485, 675, 530);  // Table leg
+    bar(725, 485, 735, 530);  // Table leg
+    // Chair 1
+    setfillstyle(SOLID_FILL, DARKGRAY);
+    bar(610, 470, 640, 480);
+    bar(610, 480, 620, 515);
+    bar(630, 480, 640, 515);
+    // Chair 2
+    bar(760, 470, 790, 480);
+    bar(760, 480, 770, 515);
+    bar(780, 480, 790, 515);
+    // Coffee cup
+    setfillstyle(SOLID_FILL, WHITE);
+    bar(690, 445, 715, 470);
+    // Coffee inside
+    setfillstyle(SOLID_FILL, BROWN);
+    bar(693, 448, 712, 453);
+    // Cup handle
+    setcolor(WHITE);
+    circle(718, 458, 6);
+
+
 
 
 
