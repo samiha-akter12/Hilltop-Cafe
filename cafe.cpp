@@ -79,6 +79,54 @@ void drawCafe() {
 
 
 
+      // Interior counter
+    setfillstyle(SOLID_FILL, BROWN);
+    bar(360, 445, 465, 475);
+    setcolor(WHITE);
+    rectangle(360, 445, 465, 475);
+    // Coffee machine
+    setfillstyle(SOLID_FILL, DARKGRAY);
+    bar(390, 395, 430, 420);
+    setcolor(WHITE);
+    rectangle(390, 395, 430, 420);
+    // Coffee machine nozzle
+    setfillstyle(SOLID_FILL, DARKGRAY);
+    bar(405, 420, 415, 428);
+    // Interior chair
+    setfillstyle(SOLID_FILL, LIGHTBLUE);
+    bar(570, 455, 595, 465);
+    bar(570, 465, 577, 490);
+    bar(588, 465, 595, 490);
+    // Interior table
+    setfillstyle(SOLID_FILL, BROWN);
+    bar(605, 455, 670, 465);
+    bar(613, 465, 620, 490);
+    bar(655, 465, 662, 490);
+    // Interior label
+    setcolor(YELLOW);
+    settextstyle(DEFAULT_FONT, HORIZ_DIR, 1);
+    outtextxy(365, 430, "Coffee Counter");
+    // Coffee cup animation
+    for (int i = 0; i <= 12; i++) {
+        // Draw coffee cup
+        setfillstyle(SOLID_FILL, WHITE);
+        bar(398, 430, 422, 445);
+        setcolor(WHITE);
+        rectangle(398, 430, 422, 445);
+        // Coffee filling
+        setfillstyle(SOLID_FILL, BROWN);
+        bar(400, 445 - i, 420, 444);
+        // Coffee pouring stream
+        setfillstyle(SOLID_FILL, BROWN);
+        bar(408, 426, 412, 430);
+        delay(150);
+    }
+    // Project title
+    setcolor(WHITE);
+    settextstyle(DEFAULT_FONT, HORIZ_DIR, 2);
+    outtextxy(300, 570, "Welcome to Hilltop Cafe!");
+
+
 
 
 
