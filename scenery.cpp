@@ -37,5 +37,19 @@ void drawScenery() {
     fillellipse(190, 370, 45, 45);
     fillellipse(160, 390, 30, 30);
     fillellipse(220, 390, 30, 30);
+// Ground
+    setfillstyle(SOLID_FILL, GREEN);
+    bar(0, 450, 1000, 700);
+    // Walking path
+    setfillstyle(SOLID_FILL, LIGHTGRAY);
+    int path[] = {
+        450, 500,
+        600, 500,
+        850, 700,
+        650, 700,
+        450, 500
+    };
+    fillpoly(4, path);
+    
 }
 #endif
