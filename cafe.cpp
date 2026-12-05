@@ -36,6 +36,24 @@ void drawCafe() {
 
 
 
+     // Window
+    setfillstyle(SOLID_FILL, LIGHTBLUE);
+    bar(380, 340, 450, 400);
+    // Window frame
+    setcolor(WHITE);
+    rectangle(380, 340, 450, 400);
+    line(415, 340, 415, 400);
+    line(380, 370, 450, 370);
+    // Window glass
+    setfillstyle(SOLID_FILL, LIGHTCYAN);
+    bar(610, 330, 680, 390);
+    setcolor(WHITE);
+    line(645, 330, 645, 390);
+    line(610, 360, 680, 360);
+
+
+
+
 
 
 
