@@ -16,5 +16,28 @@ void drawCafe() {
     setcolor(WHITE);
     settextstyle(DEFAULT_FONT, HORIZ_DIR, 2);
     outtextxy(495, 240, "CAFE");
+
+
+
+
+      // Cafe stairs
+    setfillstyle(SOLID_FILL, DARKGRAY);
+    bar(450, 500, 590, 520);   // First step
+    bar(430, 520, 610, 540);   // Second step
+    bar(410, 540, 630, 560);   // Third step
+    // Door
+    setfillstyle(SOLID_FILL, BROWN);
+    bar(480, 390, 560, 500);
+    // Door handle
+    setcolor(YELLOW);
+    setfillstyle(SOLID_FILL, YELLOW);
+    fillellipse(535, 420, 5, 5);
+
+
+
+
+
+
+
 }
 #endif
